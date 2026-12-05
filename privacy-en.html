@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow,noarchive" name="robots"/><meta content="no-referrer" name="referrer"/><title>Privacy policy | RepLeague Star</title><link href="favicon.svg" rel="icon" type="image/svg+xml"/><link href="base.css" rel="stylesheet"/><link href="style.css" rel="stylesheet"/><script defer="" src="app.js"></script><link href="https://repleaguestar.com/privacy-en.html" rel="canonical"/></head><body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header"><a aria-label="RepLeague Support" class="wordmark" href="index-en.html"><img alt="" height="42" src="assets/app-icon.png" width="42"/><span>RepLeague<small>REPLEAGUE STAR</small></span></a>
+<nav aria-label="Main navigation"><a href="index-en.html">Support</a><a aria-current="page" href="privacy-en.html">Privacy</a><a href="account-deletion-en.html">Account deletion</a><a href="operator-en.html">Legal notice</a></nav>
+<div class="tools"><a aria-label="Auf Deutsch wechseln" class="language" href="privacy.html" lang="de">DE</a><button aria-label="Change color theme" id="theme" title="Change color theme" type="button"><span aria-hidden="true">◐</span></button></div></header>
+<main class="container" id="main"><header class="page-heading"><p class="eyebrow">REPLEAGUE · INFORMATION</p><h1>Privacy policy</h1><p class="lead">What RepLeague processes, where information is stored, and how you stay in control.</p><p class="meta">Release draft · 23 November 2026</p></header><div class="document-layout"><aside class="contents"><div class="toc">
+<ul>
+<li><a href="#controller-and-contact">Controller and contact</a></li>
+<li><a href="#workouts-and-information-on-your-device">Workouts and information on your device</a></li>
+<li><a href="#android-backup-and-direct-device-transfer">Android backup and direct device transfer</a></li>
+<li><a href="#manual-workout-files">Manual workout files</a></li>
+<li><a href="#optional-health-connect">Optional Health Connect</a></li>
+<li><a href="#google-sign-in-profile-and-online-league">Google sign-in, profile and online league</a></li>
+<li><a href="#service-providers-technical-data-and-processing-locations">Service providers, technical data and processing locations</a></li>
+<li><a href="#purposes-and-legal-bases">Purposes and legal bases</a></li>
+<li><a href="#retention-and-deletion">Retention and deletion</a></li>
+<li><a href="#account-deletion-and-your-rights">Account deletion and your rights</a></li>
+<li><a href="#associated-website">Associated website</a></li>
+<li><a href="#support-mailbox-and-case-records">Support mailbox and case records</a></li>
+</ul>
+</div>
+</aside><article class="prose"><h2 id="controller-and-contact">Controller and contact</h2>
+<p>The controller for RepLeague Pushupcounter, listed as
+“RepLeague: Pushup Squat Plank”, is:</p>
+<ul>
+<li>Controller: Andreas Bauer.</li>
+<li>Business name: Andreas Bauer.</li>
+<li>Legal form/status: Austrian sole proprietor.</li>
+<li>Address: Raffelspergergasse 33/2/1, 1190 Vienna, Austria.</li>
+<li>Privacy, support and deletion requests: <a href="mailto:help@repleaguestar.com">help@repleaguestar.com</a>.</li>
+</ul>
+<p>This draft describes
+<code>com.repleague.pushupcounter</code> and the associated web services expressly
+described here. Basic workout features can be used without signing in to
+the online league.</p>
+<h2 id="workouts-and-information-on-your-device">Workouts and information on your device</h2>
+<p>The app stores workout discipline, date, time, repetitions or plank duration,
+and estimated calories. These support history, statistics, achievements and
+coach features. Settings, language, avatar, coach and challenge state are
+also processed locally.</p>
+<p>Supported Bluetooth belt features may process device identifiers and names,
+heart-rate readings, beat intervals, and workout or resting summaries.
+An optional birth year is used to estimate heart-rate zones. These features
+provide fitness information, not medical diagnoses. Bluetooth scanning is
+used to connect to a belt, not to determine your location.</p>
+<p>Belt features require a supported device and Bluetooth permissions.
+Speech uses your selected Android text-to-speech engine; local or network
+processing depends on that provider, voice and configuration.
+Local storage does not mean that backup copies cannot be created.</p>
+<h2 id="android-backup-and-direct-device-transfer">Android backup and direct device transfer</h2>
+<p>Supported Android backup may include the local application database with
+workout, coach, heart-rate and resting data, achievements, and selected
+settings including birth year. The app permits automatic cloud backup only
+on Android 9 or later when the required client-side encryption conditions
+are met. Supported direct device transfer is a separate route.</p>
+<p>The new backup selection excludes authentication/SDK caches, Health Connect
+access choices and sync tokens, saved belt connections, sensor calibration,
+and internal workout-JSON copies. After an actual restore, you deliberately
+set up sign-in, Health Connect, belt connection and calibration again.
+A normal app update does not reset these settings.</p>
+<p>Backup availability and timing also depend on Android, your backup account,
+screen lock, transport and storage limits. An always-current or complete copy
+is not guaranteed. Automatic app backup is excluded on Android 7/8 by these
+rules. Older backups may have a different scope.</p>
+<h2 id="manual-workout-files">Manual workout files</h2>
+<p>The manual JSON format contains workout entries with their stored origin and
+recognition confidence. It is not a full backup of achievements, settings,
+birth year, or heart-rate/resting recordings. The app does not encrypt the JSON
+file; anyone obtaining access to it can read its contents.</p>
+<p>A replacing import requires confirmation and replaces the local workout
+collection. Origin cannot reliably be reconstructed from older files, whose
+entries may remain as uncounted history. Copies stored outside the app are
+under your control.</p>
+<h2 id="optional-health-connect">Optional Health Connect</h2>
+<p>Reading and writing are activated separately and require the corresponding
+system permissions. Reading processes available exercise sessions, including
+start/end times, exercise information, performance values, and record/origin
+identifiers. Eligible sessions can contribute to statistics and scoring;
+unknown or unresolved entries remain uncounted.</p>
+<p>If you also use the online league, eligible Health Connect imports may affect
+season results sent to Firebase and displayed to other signed-in users.
+Possible copies are not automatically merged or counted twice; the app may
+retain them for review without counting them.</p>
+<p>Writing sends newly completed app-created workouts to Health Connect as
+exercise sessions. Other apps may access them if you grant permission there.
+Imported workouts and your entire historical collection are not automatically
+written back. This integration does not transfer heart-rate recordings or
+birth year to Health Connect.</p>
+<p>Health Connect is not a backup of the whole app. You can change the app switches
+and system permissions. Revoking access stops future permitted access, but does
+not automatically remove records already imported locally or previously written
+to Health Connect.</p>
+<h2 id="google-sign-in-profile-and-online-league">Google sign-in, profile and online league</h2>
+<p>Optional sign-in uses Google and Firebase Authentication. Identifiers, tokens
+and provider-supplied profile details such as name and email are processed for
+authentication and account association. RepLeague does not ask for your
+Google password.</p>
+<p>Your app profile includes a user ID, display name, country, continent, avatar
+and league/class assignment. The display name may come from your Google name
+or, as a fallback, the part of your email address before <code>@</code>.
+Participation is not promised to be anonymous or automatically pseudonymous.
+Country is suggested from device language/region and can be changed; this
+does not use GPS.</p>
+<p>The league processes discipline-specific season totals, active days and derived
+scores, together with plausibility information such as flags and repetition
+intervals. Your entire local workout database is not uploaded. Birth year and
+heart-rate/resting recordings are not part of the leaderboard payload.</p>
+<p>Profiles and leaderboard information are readable by other signed-in app
+users. Email is not shown as a separate field in the intended leaderboard
+screen, but your display name may reveal personal information. The app
+calculates rankings and may reject conflicting season submissions.</p>
+<h2 id="service-providers-technical-data-and-processing-locations">Service providers, technical data and processing locations</h2>
+<p>Google/Firebase services support authentication and online features.
+In addition to app-submitted content, their SDKs may process IP addresses,
+device/SDK metadata, function calls and, depending on the service,
+identifiers or tokens. Guest use is not a blanket promise of no network
+activity on the device.</p>
+<p><strong>Pending confirmation: Service providers, processing locations and transfer safeguards.</strong>
+An EU database region alone does not establish that every related service
+and operational data item is processed exclusively within Europe.</p>
+<p>Firebase documents HTTPS in transit and encryption at rest for several
+services. This is not a statement that every app data path or exported file
+is end-to-end encrypted.
+(<a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>)</p>
+<h2 id="purposes-and-legal-bases">Purposes and legal bases</h2>
+<p><strong>Pending confirmation: Legal bases for each processing purpose.</strong></p>
+<p>Optional features may be restricted or unavailable without the information
+or permissions they require. This does not make all information mandatory
+for the basic workout features. Where processing relies on consent, you may
+withdraw it for the future without affecting earlier lawful processing.</p>
+<h2 id="retention-and-deletion">Retention and deletion</h2>
+<p>Local data generally remains until removed through the relevant app or Android
+controls. Online account deletion does not automatically delete these
+independent local collections. Exported files, Android backups and Health
+Connect data may require separate management in those systems.</p>
+<p>App-account cloud profiles and season information remain until account
+deletion or another specified deletion process. Account deletion runs in the
+background and may require retries. After the authentication account is
+removed, a technical deletion state remains for a safety period: the current
+process waits at least 70 minutes after confirmed authentication absence
+before further cleanup. Completion exactly after 70 minutes is not guaranteed.</p>
+<p>An account disappearing from the app or administration console does not prove
+that every provider backup copy has been removed immediately. Firebase describes
+removing authentication information from live and backup systems within
+180 days after deletion is initiated; logged authentication IP addresses are
+retained for a few weeks. This provider period is not an additional chosen
+retention period for an active RepLeague profile.
+(<a href="https://firebase.google.com/support/privacy">Firebase retention</a>)</p>
+<p>The following internal retention policy has been adopted for email deletion
+requests: supporting material is deleted no later than 30 days after case
+closure. A protected minimal case record is retained for no more than twelve
+months after closure and then deleted, including account association. Case
+closure means sending the completion notice after the full completion check.
+The minimal record documents how the request was handled and contains only
+necessary account association, confirmation, acceptance, verified scope,
+outcome and completion notice. It excludes health data, access tokens and
+extensive raw logs. In a specific dispute, only necessary records may be
+retained longer for a documented reason, with necessity reviewed every
+three months.</p>
+<p><strong>Pending confirmation: Retention of technical logs and general support requests.</strong></p>
+<h2 id="account-deletion-and-your-rights">Account deletion and your rights</h2>
+<p>Request deletion through “Delete account” in the app or via <a href="account-deletion-en.html">Account deletion</a>.
+Acceptance is not confirmation of completed deletion. Your Google/Gmail
+account remains; local workouts and independent copies are not automatically
+deleted with the app account.</p>
+<p>Subject to applicable law, you may request access, correction, erasure,
+restriction and portability, object to processing or withdraw consent.
+Contact <a href="mailto:help@repleaguestar.com">help@repleaguestar.com</a>. You may also complain to a competent data-protection
+supervisory authority.</p>
+<p>GDPR requests are answered without undue delay and generally within one month.
+Legally permitted extensions are explained within that period; this is not a
+blanket extension for every deletion request.
+(<a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR Articles 12 and 15–22</a>)</p>
+<h2 id="associated-website">Associated website</h2>
+<p>The associated website is https://repleaguestar.com/, hosted using GitHub
+Pages. GitHub logs and stores visitors' IP addresses for security purposes,
+including visitors who are not signed in to GitHub.
+(<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>)</p>
+<p>The email address <a href="mailto:help@repleaguestar.com">help@repleaguestar.com</a> is intended for support,
+privacy and deletion requests. Do not send passwords, sign-in codes or
+unnecessary health information.</p>
+<p><strong>Pending confirmation: Roles and contractual arrangements for website and email providers.</strong></p>
+<h2 id="support-mailbox-and-case-records">Support mailbox and case records</h2>
+<p>Requests sent to <a href="mailto:help@repleaguestar.com">help@repleaguestar.com</a> are processed to respond and verify account deletion requests. The case record is separate from the app account.</p></article></div></main>
+<footer class="site-footer"><div><strong>RepLeague Star</strong><p>© 2026 Andreas Bauer</p></div><nav aria-label="Footer navigation"><a href="index-en.html">Support</a><a aria-current="page" href="privacy-en.html">Privacy</a><a href="account-deletion-en.html">Account deletion</a><a href="operator-en.html">Legal notice</a></nav><small>Private release draft · Not published</small></footer></body></html>
